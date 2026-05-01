@@ -75,7 +75,7 @@ Run API:
 
 ## Installation
 
-    git clone <rep_url>
+    git clone https://github.com/Car1LL/Telco-Customer-Churn.git
     cd telco-customer-churn
     pip3 install -r requirements.txt
 
